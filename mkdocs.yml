@@ -1,0 +1,28 @@
+site_name: レシピ # サイト名（お好みで変更してください）
+site_url: https://FamNomura.github.io/fam_receta/
+
+theme:
+  name: material
+  language: ja # 日本語化プラグイン
+  palette:
+    scheme: default # 'slate' に変更するとダークモードになります
+    primary: indigo
+    accent: indigo
+
+# プラグインの設定（ご要望の検索機能とタグ機能）
+plugins:
+  - search:
+      lang: ja
+  - tags
+
+# マークダウンの拡張機能
+markdown_extensions:
+  - admonition # 警告やメモのブロック
+  - pymdownx.details # 折りたたみ要素
+  - pymdownx.superfences # コードブロックの拡張
+  - pymdownx.tasklist: # タスクリスト
+      custom_checkbox: true
+
+# ナビゲーション（後からフォルダを増やした際にここへ追記します）
+nav:
+  - ホーム: index.md
